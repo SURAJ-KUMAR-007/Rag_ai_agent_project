@@ -1,0 +1,18 @@
+curl -X POST http://127.0.0.1:8000/ask 
+     -H "Content-Type: application/json" 
+     -d '{"question":"hi how are u? what 2+2?"}'
+
+curl -X POST http://127.0.0.1:8000/upload \
+  -F "file=@PDFs/langchain_doc.txt"
+
+
+
+//docs curls
+curl -X POST http://127.0.0.1:8000/ask \
+  -H "Content-Type: application/json" \
+  -d "{\"question\": \"what does the uploaded file say about Agents in LangChain?\"}"
+
+
+curl -X POST http://127.0.0.1:8000/ask \
+  -H "Content-Type: application/json" \
+  -d "{\"question\": \"in the pdf, what does it say about vector database and its role?\"}"

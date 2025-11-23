@@ -1,0 +1,1 @@
+for server run:  uvicorn main:app --reload or python main.py
